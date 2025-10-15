@@ -1,0 +1,157 @@
+what is react:
+ it is a powerful framework used to create a dynamic and single page web applications.
+example:
+rapido,flipkart
+It is introduced by facebook(Meta).
+
+using languages are: javascript and excel
+Tools needed: vs code/eclipse ide
+              download and install node.
+              downloade and install react
+
+How to create and run a React project:
+-----------------------------------------------------------
+
+1. Open the folder through vscode.
+
+2. Open the terminal in vscode and the installed version of node.
+    for that we are using the command in node --version
+
+3. npm create vite@latest (this command is supposed to type in terminal)
+    3.0:give tghe project name
+    3.1:select the framework......select the react framework
+    3.2:select the language.......select javascript language
+
+4. Change your path to current working project for that the command used is:cd kluerp(cd singletab)
+
+5. Install all packages neede to run a react project
+            npm install
+
+6. to run the react appilcation :
+            npm run dev
+
+            Components are saved with the extension .jsx
+Ex: Student.jsx
+    Faculty.jsx
+first letter in the component must be the uppercase.
+
+props:
+props stands for properties
+
+data transfrom parent to child componen
+child to parent not possible
+child component only perform read operation.
+
+propsdrilling:
+p->c1->c2->
+data transfer from child1 tp child2 component.
+
+
+Examples:
+
+parent.jsx&child1.jsx
+import React from 'react'
+import Child1 from './Child1'
+
+const Parent = () => {
+  return ( 
+    <div>
+      <Child1 key1="Saranya" key2="31774"/>
+    </div>
+  )
+}
+
+export default Parent
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import React from 'react'
+
+const Child1 = (props) => {
+  return (
+    <div>
+      <h1>{props.key1}</h1>
+      <h2>{props.key2}</h2>
+    </div>
+  )
+}
+
+export default Child1
+
+---------------------------------------------------------------------------------------------------
+
+
+example for destruting:
+import React from 'react'
+
+const Child1 = (props) => {
+    const{key1,key2}=props;
+  return (
+    <div>
+      <h1>{props.key1}</h1>
+      <h2>{props.key2}</h2>
+    </div>
+  )
+}
+
+export default Child1
+---------------------------------------------------------------
+
+
+How to import bootstrap properties into react component:
+To import Bootstrap properties into react components: we use two approaches
+
+oneway is npm install bootsrtap in (in the terminal)
+Second is :
+in the (index.html)
+Copy paste the CSS and js cdn.
+--------------------------------------------------------
+Material UI:-
+How to import miui properties in react 
+diff b/w bootstrap and material ui 
+create a registration page using ui
+
+
+
+
+
+=====================================
+what is routing in reacctr?
+navigating from one component to the another component is known as rounting
+
+what are the predefined components used to implement routing in reacct?
+--><Route></Route> :
+                   used to create a Route
+--><Routes></Routes> : 
+                   used to wrap a group of route or encapsulation the route 
+--><Link></Link> :
+                   used to create a link to the route
+--><BrowserRouter></BrowserRouter> : 
+                   is used to encapsulate the main component
+
+                   in main.jsx :
+                   <StrictMode>
+                   <BrowserRouter>
+                   <Master />
+                   </BrowserRouter>
+                   </StrictMode>
+--><Outlet></Outlet> :
+                   is used to maintain heirarchy if the routes.
+
+==> ***npm install react router  dom@6****** 
+                or
+==>npm install react router dom
+
+1)npm install react-router-dom@6
